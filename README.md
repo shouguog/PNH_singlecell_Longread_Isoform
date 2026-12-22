@@ -1,6 +1,6 @@
 # Single-Cell Long-Read Isoform Pipeline
 
-An end-to-end bioinformatics workflow for processing PacBio Kinnex full-length single-cell transcriptomic data, reconstructing transcript isoforms, and evaluating functional isoform switching for **PNH disease**.
+An end-to-end bioinformatics workflow for processing PacBio Kinnex full-length single-cell transcriptomic data, reconstructing transcript isoforms, and evaluating functional isoform switching for **Paroxysmal nocturnal hemoglobinuria**.
 
 # Overview
 This repository integrates PacBio Iso-Seq read processing, IsoQuant transcript quantification, and SQANTI3 structural classification to uncover cell-type-specific splicing and isoform diversity from long-read single-cell libraries.
@@ -39,7 +39,11 @@ The pipeline is based on:
 
 ## Requirements
 
-TODO: list software and versions (e.g. Iso-Seq / SMRT Link tools, pbmm2, SQANTI3, IsoQuant, scheduler/conda environment).
+• PacBio SMRT Link / Iso-Seq tools and pbmm2
+
+• IsoQuant and SQANTI3
+
+• Conda / SLURM cluster environment (such as NIH Biowulf)
 
 ## Usage
 
@@ -60,4 +64,4 @@ We thank **Dr. Rhett Rautsaw** for helpful discussion and for providing the Kinn
 
 ## Contact
 
-TODO: maintainer name and email.
+Shouguo Gao, Ph.D. (gaos2@nih.gov).
