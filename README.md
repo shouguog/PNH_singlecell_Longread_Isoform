@@ -10,26 +10,26 @@ The pipeline is based on:
 
 ## Workflow overview
 
-![Kinnex scRNA workflow](Kinnex-scRNA_workflow.png)
+![Kinnex scRNA workflow](Kinnex_scRNA_Workflow.png)
 
 *Figure 1. Kinnex single-cell RNA workflow. Figure provided by Dr. Rhett Rautsaw ([https://rhettrautsaw.github.io/](https://rhettrautsaw.github.io/)).*
 
-![Iso-Seq figure 1](isoseq_figure1.png)
+![Iso-Seq figure 1](isoseq-clustering-workflow.png)
 
 *Figure 2. Iso-Seq workflow. Source: [isoseq.how](https://isoseq.how).*
 
-![Iso-Seq figure 2](isoseq_figure2.png)
+![Iso-Seq figure 2](pb_colors_categories.png)
 
-*Figure 3. Iso-Seq workflow. Source: [isoseq.how](https://isoseq.how).*
+*Figure 3. Isoform Categary. Source: [isoseq.how](https://isoseq.how).*
 
 ## Repository contents
 
 | File | Description |
 |------|-------------|
-| `step0.sh` | Step 0: TODO |
-| `step1.sh` | Step 1: TODO |
-| `step2.sh` | Step 2: TODO |
-| `step3.sh` | Step 3: TODO |
+| `step0.sh` | Step 0: To Be Added|
+| `step1.sh` | Step 1: To Be Added|
+| `step2.sh` | Step 2: To Be Added|
+| `step3.sh` | Step 3: To Be Added|
 | `08_scKinnex.isoquant.yaml` | IsoQuant configuration for the scKinnex data |
 | `READMEkinnex.md` | Notes from the Kinnex_IsoSeq_pipelines workflow |
 | `images/` | Figures used in this README |
@@ -42,27 +42,7 @@ TODO: list software and versions (e.g. Iso-Seq / SMRT Link tools, pbmm2, SQANTI3
 
 Run the steps in order:
 
-```bash
-bash step0.sh   # TODO: describe
-bash step1.sh   # TODO: describe
-bash step2.sh   # TODO: describe
-bash step3.sh   # TODO: describe
-```
-
-### Step 0: TODO
-Inputs / outputs / key parameters.
-
-### Step 1: TODO
-Inputs / outputs / key parameters.
-
-### Step 2: TODO
-Inputs / outputs / key parameters.
-
-### Step 3: TODO
-Inputs / outputs / key parameters.
-
 ## Configuration
-
 `08_scKinnex.isoquant.yaml` holds the IsoQuant settings. TODO: summarize the main fields (reference genome, annotation, input BAMs, output directory).
 
 ## Acknowledgments
