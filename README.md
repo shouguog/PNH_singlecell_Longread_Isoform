@@ -1,6 +1,9 @@
-# PNH Single-Cell Long-Read (PacBio Kinnex) Pipeline
+# Single-Cell Long-Read Isoform Pipeline
 
-A pipeline for single-cell long-read RNA-seq analysis of PacBio Kinnex (MAS-Seq) data for the **PNH project**.
+An end-to-end bioinformatics workflow for processing PacBio Kinnex full-length single-cell transcriptomic data, reconstructing transcript isoforms, and evaluating functional isoform switching for **PNH disease**.
+
+# Overview
+This repository integrates PacBio Iso-Seq read processing, IsoQuant transcript quantification, and SQANTI3 structural classification to uncover cell-type-specific splicing and isoform diversity from long-read single-cell libraries.
 
 The pipeline is based on:
 
