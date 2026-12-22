@@ -10,15 +10,15 @@ The pipeline is based on:
 
 ## Workflow overview
 
-![Kinnex scRNA workflow](images/Kinnex-scRNA_workflow.png)
+![Kinnex scRNA workflow](Kinnex-scRNA_workflow.png)
 
 *Figure 1. Kinnex single-cell RNA workflow. Figure provided by Dr. Rhett Rautsaw ([https://rhettrautsaw.github.io/](https://rhettrautsaw.github.io/)).*
 
-![Iso-Seq figure 1](images/isoseq_figure1.png)
+![Iso-Seq figure 1](isoseq_figure1.png)
 
 *Figure 2. Iso-Seq workflow. Source: [isoseq.how](https://isoseq.how).*
 
-![Iso-Seq figure 2](images/isoseq_figure2.png)
+![Iso-Seq figure 2](isoseq_figure2.png)
 
 *Figure 3. Iso-Seq workflow. Source: [isoseq.how](https://isoseq.how).*
 
