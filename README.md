@@ -1,6 +1,6 @@
 # Single-Cell Long-Read Isoform Pipeline
 
-An end-to-end bioinformatics workflow for processing PacBio Kinnex full-length single-cell transcriptomic data, reconstructing transcript isoforms, and evaluating functional isoform switching for **Paroxysmal nocturnal hemoglobinuria**. Single-cell RNA sequencing has previously been reported in <a hre="https://www.nature.com/articles/s41375-026-02914-5", target="_blank">Mizumaki H, Gao S, Wu Z, et al. Leukemia. 2026;40(7):1368-1380</a>.
+An end-to-end bioinformatics workflow for processing PacBio Kinnex full-length single-cell transcriptomic data, reconstructing transcript isoforms, and evaluating functional isoform switching for **Paroxysmal nocturnal hemoglobinuria**. Single-cell RNA sequencing has previously been reported in <a href="https://www.nature.com/articles/s41375-026-02914-5" target="_blank">Mizumaki H, Gao S, Wu Z, et al. Leukemia. 2026;40(7):1368-1380</a>.
 
 # Overview
 This repository integrates PacBio Iso-Seq read processing, IsoQuant transcript quantification, and SQANTI3 structural classification to uncover cell-type-specific splicing and isoform diversity from long-read single-cell libraries.
