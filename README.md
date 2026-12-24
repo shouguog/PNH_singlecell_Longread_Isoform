@@ -45,7 +45,7 @@ The pipeline is based on:
 Run the steps in order:
 
 ## Configuration
-`08_scKinnex.isoquant.yaml` holds the IsoQuant settings. TODO: summarize the main fields (reference genome, annotation, input BAMs, output directory).
+`08_scKinnex.isoquant.yaml` holds the IsoQuant settings. See step3.sh for the reference genome, annotation, input BAMs, output directory. huge memory and disk storage needed.
 
 ## Acknowledgments
 
