@@ -13,16 +13,11 @@ The pipeline is based on:
 
 ## Workflow overview
 
-![Kinnex scRNA workflow](Kinnex_scRNA_Workflow.png)
-
+<img src="Kinnex_scRNA_Workflow.png" alt="ABCD" width="600">
 *Figure 1. Kinnex single-cell RNA workflow. Figure provided by Dr. Rhett Rautsaw ([https://rhettrautsaw.github.io/](https://rhettrautsaw.github.io/)).*
-
-![Iso-Seq figure 1](isoseq-clustering-workflow.png)
-
+<img src="isoseq-clustering-workflow.png" alt="ABCD" width="600">
 *Figure 2. Iso-Seq workflow. Source: [isoseq.how](https://isoseq.how).*
-
-![Iso-Seq figure 2](pb_colors_categories.png)
-
+<img src="pb_colors_categories.png" alt="ABCD" width="600">
 *Figure 3. Isoform Categary. Source: [isoseq.how](https://isoseq.how).*
 
 ## Repository contents
@@ -34,8 +29,8 @@ The pipeline is based on:
 | `step2.sh` | Step 2: Prefix read names, copy CB to XB, and update SM tag in header|
 | `step3.sh` | Step 3: Run Isoquant with the modified bam file|
 | `08_scKinnex.isoquant.yaml` | IsoQuant configuration for the scKinnex data |
-| `READMEkinnex.md` | Notes from the Kinnex_IsoSeq_pipelines workflow |
-| `images/` | Figures used in this README |
+| `README.md` | Notes from the Kinnex_IsoSeq_pipelines workflow |
+
 
 ## Requirements
 
