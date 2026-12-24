@@ -29,10 +29,10 @@ The pipeline is based on:
 
 | File | Description |
 |------|-------------|
-| `step0.sh` | Step 0: To Be Added|
-| `step1.sh` | Step 1: To Be Added|
-| `step2.sh` | Step 2: To Be Added|
-| `step3.sh` | Step 3: To Be Added|
+| `step0.sh` | Step 0: Standard isoseq3 pipeline|
+| `step1.sh` | Step 1: Collapses molecules with the same CBC and UMI|
+| `step2.sh` | Step 2: Prefix read names, copy CB to XB, and update SM tag in header|
+| `step3.sh` | Step 3: Run Isoquant with the modified bam file|
 | `08_scKinnex.isoquant.yaml` | IsoQuant configuration for the scKinnex data |
 | `READMEkinnex.md` | Notes from the Kinnex_IsoSeq_pipelines workflow |
 | `images/` | Figures used in this README |
