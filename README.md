@@ -29,7 +29,7 @@ The pipeline is based on:
 | `step2.sh` | Step 2: Prefix read names, copy CB to XB, and update SM tag in header|
 | `step3.sh` | Step 3: Run Isoquant with the modified bam file|
 | `08_scKinnex.isoquant.yaml` | IsoQuant configuration for the scKinnex data |
-| `README.md` | Notes from the Kinnex_IsoSeq_pipelines workflow |
+| `Kinnex_IsoSeq_Pipelines/resources/README.md` | Notes from the Kinnex_IsoSeq_pipelines workflow |
 
 
 ## Requirements
